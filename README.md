@@ -1,6 +1,6 @@
 # wb-conversation-io
 
-WorkBuddy 对话记录导入导出工具。支持 macOS ↔ Windows ↔ Linux 双向迁移。
+WorkBuddy 对话记录导入导出工具。支持 macOS ↔ Windows 双向迁移。
 
 只需告诉脚本任务目录在哪——导出自动生成 `conv.zip`，导入自动读取。
 
@@ -40,7 +40,7 @@ A 电脑（导出） → 搬运任务文件夹 → B 电脑（导入）
 
 ```bash
 # 克隆或解压到 WorkBuddy skills 目录
-git clone <repo-url> ~/.workbuddy/skills/wb-conversation-io
+git clone https://github.com/bdceo/wb-conversation-io.git ~/.workbuddy/skills/wb-conversation-io
 ```
 
 之后在 WorkBuddy 中直接说"导出对话"或"导入对话"即可。
